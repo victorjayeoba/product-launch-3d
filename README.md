@@ -293,5 +293,5 @@ skills/product-launch-3d/
 
 <div align="center">
 <br/>
-<sub>Made by <a href="https://www.victorjayeoba.me">Victor Jayeoba</a> with Claude Code. If it helped you, a star helps other people find it.</sub>
+<sub>Made by <a href="https://www.victorjayeoba.me">Victor Jayeoba</a>. If it helped you, a star helps other people find it.</sub>
 </div>
