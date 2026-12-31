@@ -52,10 +52,6 @@ Every frame is drawn by code, on my own laptop. **Click a film to play it with s
 <table>
 <tr>
 <td valign="top">
-<a href="https://github.com/user-attachments/assets/36e8e3df-e81e-4bdb-a676-1d4deff5a000"><img src="media/ladder.webp" alt="A question is typed on a phone, a yellow button is pressed, and rows of answer cards light up around it" /></a><br/>
-<sub><b>Ask the street</b> · an app where one question gets 128 answers.</sub>
-</td>
-<td valign="top">
 <a href="https://github.com/user-attachments/assets/2adf18af-deed-42dd-84f0-199521e33f8d"><img src="media/night-shift.webp" alt="A black coffee can with an amber stripe, wet with drops, its lid cracking open as the lights come on" /></a><br/>
 <sub><b>Night Shift</b> · cold brew, tall for Reels.</sub>
 </td>
