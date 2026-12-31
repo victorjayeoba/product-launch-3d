@@ -68,11 +68,14 @@ The level to aim for. I made these three with Claude Code on the way here, and w
 
 <table>
 <tr>
-<td colspan="2" valign="top">
+<td valign="top">
 <a href="https://github.com/user-attachments/assets/93753991-e75b-4ee2-b6ab-25a56c0ccb7c"><img src="media/nowhere-is-far.webp" alt="A green line of light races over a city at night, along the sea floor and into Tokyo" /></a><br/>
 <sub><b>Nowhere is far</b> · WhatsApp. One "hi" travels from Lagos to Tokyo. Built in Blender, driven by Claude.</sub>
 </td>
 </tr>
+</table>
+
+<table>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/user-attachments/assets/725fc0f9-dcff-4d95-8c6a-dc2c006cf254"><img src="media/da-da-da-dum.webp" alt="Four fingers tap da da da DUM, a search box answers with Beethoven, then a fish with a lamp" /></a><br/>
