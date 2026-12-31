@@ -1,0 +1,20 @@
+{
+  "title": "Starter film: a made-up camera",
+  "size": [1920, 1080],
+  "fps": 60,
+  "bpm": 120,
+  "seconds": 12,
+  "marks": { "snap": 3.5, "apart": 4, "home": 7.5, "whole": 8, "name": 9.5 },
+  "shots": [
+    ["edge", 0, 2, "Darkness. One strip of light slides along the top of the camera", "A low hit, then almost nothing"],
+    ["eye", 2, 4, "Straight into the lens. The blades close to a small hole, and snap open", "A rise that ends on the snap"],
+    ["apart", 4, 8, "Bright studio. The lens comes apart along one line, hangs, and closes again", "The drums land"],
+    ["whole", 8, 12, "The whole camera on a dark glossy table, turning to face us", "The biggest hit, then a long ring out"]
+  ],
+  "words": [
+    [0.5, 1.9, "Look closer."],
+    [2.3, 3.4, "Closer."]
+  ],
+  "ink": "#ffffff",
+  "end": { "at": 9.5, "name": "Name", "line": "Your line goes here.", "small": "Made-up product", "x": 0.06, "y": 0.44, "align": "left" }
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Starter app film: ask the street",
+  "size": [1920, 1080],
+  "fps": 60,
+  "bpm": 120,
+  "seconds": 12,
+  "marks": { "press": 3.25, "street": 4, "yes": 7, "phone": 9.5 },
+  "typing": { "text": "Anyone got a ladder?", "from": 0.35, "to": 2.05 },
+  "total": 128,
+  "shots": [
+    ["type", 0, 2.5, "So close we see the glass. A question types itself", "One heavy key for each letter"],
+    ["press", 2.5, 4, "The button is a real thing. It goes down, and the screen goes dark", "One deep click, then nothing"],
+    [
+      "street",
+      4,
+      7,
+      "Dusk. The question flies down a street built from the neighbours' answers, and they light up as it passes",
+      "The drums land"
+    ],
+    ["yes", 7, 9.5, "We rise. Yellow lamps spread outwards, and the number on the question climbs", "Bigger with every beat"],
+    ["phone", 9.5, 12, "The phone on a dark table with all the answers on it", "The biggest hit, then a long ring out"]
+  ],
+  "words": [
+    [4.5, 6.6, "The whole street hears you."],
+    [7.3, 9.4, "Somebody has one."]
+  ],
+  "ink": "#ffffff",
+  "board": { "press": 0.35, "yes": 0.75 },
+  "end": { "at": 10, "name": "Name", "line": "Ask the street.", "small": "Made-up app", "x": 0.06, "y": 0.44, "align": "left" }
+}

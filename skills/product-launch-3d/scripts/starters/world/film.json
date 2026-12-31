@@ -1,0 +1,40 @@
+{
+  "title": "Gone: sell what you never use",
+  "size": [1920, 1080],
+  "fps": 60,
+  "bpm": 120,
+  "seconds": 10,
+  "font": "onest.woff2",
+  "marks": { "pop": 2.5, "shut": 4.5, "offers": [5, 5.5, 6], "sell": 7, "name": 8 },
+  "board": { "gone": 0.9 },
+  "shots": [
+    [
+      "shelf",
+      0,
+      2.5,
+      "A camera in a bubble drifts back from the lens and the phone swings in among everything else you own",
+      "Soft air, a tap for every word"
+    ],
+    [
+      "ring",
+      2.5,
+      4.5,
+      "Every bubble pops. The things, their photos and the phone race into a ring round the words",
+      "Pops, then the drums land"
+    ],
+    [
+      "offers",
+      4.5,
+      7,
+      "The ring shuts into the phone. Three offers land on it and the price climbs",
+      "Each offer hits a little higher"
+    ],
+    [
+      "gone",
+      7,
+      10,
+      "You press sell. Red runs out of the button, over the screen and across the wall",
+      "Press, rush, one deep hit"
+    ]
+  ]
+}

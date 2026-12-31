@@ -1,0 +1,12 @@
+{
+  "name": "victorjayeoba",
+  "owner": { "name": "Victor Jayeoba" },
+  "description": "Free Claude Code skills by Victor Jayeoba.",
+  "plugins": [
+    {
+      "name": "product-launch-3d",
+      "source": "./",
+      "description": "Make 3D launch videos and ads in code with Claude Code and Three.js, for products, apps and websites."
+    }
+  ]
+}

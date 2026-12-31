@@ -1,0 +1,12 @@
+{
+  "name": "product-launch-3d",
+  "version": "1.0.0",
+  "description": "Make 3D launch videos and ads in code with Claude Code and Three.js, for products, apps and websites.",
+  "author": {
+    "name": "Victor Jayeoba",
+    "url": "https://github.com/victorjayeoba"
+  },
+  "homepage": "https://github.com/victorjayeoba/product-launch-3d",
+  "repository": "https://github.com/victorjayeoba/product-launch-3d",
+  "keywords": ["3d", "threejs", "video", "ads", "launch", "motion-graphics"]
+}
