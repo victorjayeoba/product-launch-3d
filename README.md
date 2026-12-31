@@ -304,6 +304,12 @@ skills/product-launch-3d/
 
 [three.js](https://threejs.org), [Sonic Pi](https://sonic-pi.net) for the recordings, [Lucide](https://lucide.dev) for the icons, [Onest](https://github.com/simpals/onest) for the typeface and [Khronos PBR Neutral](https://github.com/KhronosGroup/ToneMapping) for true colours. Their licences are listed in [CREDITS.md](skills/product-launch-3d/CREDITS.md).
 
+## Licence
+
+[MIT](LICENSE). Use it, change it, share it, sell what you make with it. Just keep the licence file with it.
+
+The films and pictures in `media/` are examples to look at. The brands in them belong to their owners.
+
 <div align="center">
 <br/>
 <sub>Made by <a href="https://www.victorjayeoba.me">Victor Jayeoba</a>. If it helped you, a star helps other people find it.</sub>

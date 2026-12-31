@@ -8,4 +8,4 @@
 | The typeface in the `world` starter                     | [Onest](https://github.com/simpals/onest), Latin letters only                                                  | OFL 1.1, `onest-licence.txt` beside it  |
 | The curve that keeps brand colours true, in `studio.js` | [Khronos PBR Neutral](https://github.com/KhronosGroup/ToneMapping)                                             | Apache-2.0                              |
 
-The rest, code and words, was written for this skill. The camera, the apps, the people and the prices in the starter films are made up.
+The rest, code and words, was written for this skill by Victor Jayeoba and is MIT, in `LICENSE`. The camera, the apps, the people and the prices in the starter films are made up.

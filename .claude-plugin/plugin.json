@@ -8,5 +8,6 @@
   },
   "homepage": "https://github.com/victorjayeoba/product-launch-3d",
   "repository": "https://github.com/victorjayeoba/product-launch-3d",
+  "license": "MIT",
   "keywords": ["3d", "threejs", "video", "ads", "launch", "motion-graphics"]
 }
