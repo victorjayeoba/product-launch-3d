@@ -206,7 +206,7 @@ So this skill takes **96 pictures for every frame of the final film** and adds t
 - Edit your own camera footage.
 - The bright style, the one in Gone, is wide only for now.
 
-On a 2023 MacBook Pro the final takes about 7 minutes for a 12 second film and about 17 for 30 seconds. The bright, busy kind takes about 8 for 10 seconds. Older computers take longer.
+On a 2023 MacBook Pro the final takes 7 to 10 minutes for a 12 second film, so allow 17 to 25 for 30 seconds. The bright, busy kind takes about 8 for 10 seconds. Older computers take longer.
 
 ## For coders
 
