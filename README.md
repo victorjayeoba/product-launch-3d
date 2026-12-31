@@ -32,34 +32,36 @@ Happy New Year.
 
 Every frame is drawn by code, on my own laptop. **Click a film to play it with sound.**
 
-<a href="https://github.com/victorjayeoba/product-launch-3d/blob/films/gone.mp4"><img src="media/gone.webp" width="100%" alt="Ten second app ad: objects float in glass bubbles around a phone, join a spinning ring, then the room turns red and the word Gone appears" /></a>
+<a href="https://github.com/user-attachments/assets/4ac437f0-7e58-4afe-b797-d8eae491a523"><img src="media/gone.webp" width="100%" alt="Ten second app ad: objects float in glass bubbles around a phone, join a spinning ring, then the room turns red and the word Gone appears" /></a>
 
 <sub><b>Gone</b> · an app that sells what you never use. One bright room, ten seconds, no cuts.</sub>
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/victorjayeoba/product-launch-3d/blob/films/say-it-to-everyone.mp4"><img src="media/say-it-to-everyone.webp" alt="A post flies through a dark tunnel of other posts, then a whole stadium of posts lights up around it" /></a><br/>
+<a href="https://github.com/user-attachments/assets/21016238-3508-49b3-bfa3-c974a0fa3dd3"><img src="media/say-it-to-everyone.webp" alt="A post flies through a dark tunnel of other posts, then a whole stadium of posts lights up around it" /></a><br/>
 <sub><b>Say it to everyone</b> · X. One post, followed from the button to a stadium.</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/victorjayeoba/product-launch-3d/blob/films/camera.mp4"><img src="media/camera.webp" alt="A silver and black camera in studio light, its lens coming apart into rings and closing again" /></a><br/>
+<a href="https://github.com/user-attachments/assets/469dfc52-9c18-476a-a6be-a8cf1f663286"><img src="media/camera.webp" alt="A silver and black camera in studio light, its lens coming apart into rings and closing again" /></a><br/>
 <sub><b>Look closer</b> · a camera, from macro to a lens that comes apart.</sub>
 </td>
 </tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/victorjayeoba/product-launch-3d/blob/films/ladder.mp4"><img src="media/ladder.webp" alt="A question is typed on a phone, a yellow button is pressed, and rows of answer cards light up around it" /></a><br/>
-<sub><b>Ask the street</b> · an app where one question gets 128 answers.</sub>
-</td>
-<td width="50%" valign="top">
+</table>
+
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/victorjayeoba/product-launch-3d/blob/films/night-shift.mp4"><img src="media/night-shift.webp" alt="A black coffee can with an amber stripe, wet with drops, its lid cracking open as the lights come on" /></a></td>
-<td width="50%" valign="top"><a href="https://github.com/victorjayeoba/product-launch-3d/blob/films/evens.mp4"><img src="media/evens.webp" alt="A restaurant bill splits into three small bills, and one person is left with the lobster" /></a></td>
-</tr>
-</table>
-<sub><b>Night Shift</b> and <b>Evens</b> · tall, for Reels and TikTok.</sub>
+<td valign="top">
+<a href="https://github.com/user-attachments/assets/36e8e3df-e81e-4bdb-a676-1d4deff5a000"><img src="media/ladder.webp" alt="A question is typed on a phone, a yellow button is pressed, and rows of answer cards light up around it" /></a><br/>
+<sub><b>Ask the street</b> · an app where one question gets 128 answers.</sub>
+</td>
+<td valign="top">
+<a href="https://github.com/user-attachments/assets/2adf18af-deed-42dd-84f0-199521e33f8d"><img src="media/night-shift.webp" alt="A black coffee can with an amber stripe, wet with drops, its lid cracking open as the lights come on" /></a><br/>
+<sub><b>Night Shift</b> · cold brew, tall for Reels.</sub>
+</td>
+<td valign="top">
+<a href="https://github.com/user-attachments/assets/5e0e1210-0008-47f1-8a6f-f45703d33354"><img src="media/evens.webp" alt="A restaurant bill splits into three small bills, and one person is left with the lobster" /></a><br/>
+<sub><b>Evens</b> · splits the bill, tall for TikTok.</sub>
 </td>
 </tr>
 </table>
@@ -71,11 +73,11 @@ The level to aim for. I made these two with Claude Code on the way here, and wha
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/victorjayeoba/product-launch-3d/blob/films/nowhere-is-far.mp4"><img src="media/nowhere-is-far.webp" alt="A green line of light races over a city at night, along the sea floor and into Tokyo" /></a><br/>
+<a href="https://github.com/user-attachments/assets/93753991-e75b-4ee2-b6ab-25a56c0ccb7c"><img src="media/nowhere-is-far.webp" alt="A green line of light races over a city at night, along the sea floor and into Tokyo" /></a><br/>
 <sub><b>Nowhere is far</b> · WhatsApp. One "hi" travels from Lagos to Tokyo. Built in Blender, driven by Claude.</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/victorjayeoba/product-launch-3d/blob/films/da-da-da-dum.mp4"><img src="media/da-da-da-dum.webp" alt="Four fingers tap da da da DUM, a search box answers with Beethoven, then a fish with a lamp" /></a><br/>
+<a href="https://github.com/user-attachments/assets/725fc0f9-dcff-4d95-8c6a-dc2c006cf254"><img src="media/da-da-da-dum.webp" alt="Four fingers tap da da da DUM, a search box answers with Beethoven, then a fish with a lamp" /></a><br/>
 <sub><b>Da da da DUM</b> · Google. Badly typed searches, set to Beethoven's Fifth. 2D, drawn in code.</sub>
 </td>
 </tr>
