@@ -1,7 +1,4 @@
-<!--
-WELCOME VIDEO. When it is recorded: open this file on github.com, click the pencil, drag the video in right here,
-and delete this note. GitHub turns it into a player at the top of the page (up to 10 MB on a free account).
--->
+https://github.com/user-attachments/assets/675c0a35-091c-4b32-9867-9a9fa6f77408
 
 <img src="media/banner.jpg" alt="The words Product Launch 3D in thick letters, floating in a bright blue room with a phone, a red camera and small objects in glass bubbles" />
 
