@@ -202,7 +202,7 @@ So this skill takes **96 pictures for every frame of the final film** and adds t
 ## What it can't do
 
 - People, faces, animals, cloth, messy food and pouring water. They look fake.
-- Whole cities and weather. A real 3D program does those better.
+- Whole cities and weather. Use Blender for those, like the WhatsApp film above.
 - Edit your own camera footage.
 - The bright style, the one in Gone, is wide only for now.
 
