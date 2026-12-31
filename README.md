@@ -1,4 +1,4 @@
-https://github.com/user-attachments/assets/675c0a35-091c-4b32-9867-9a9fa6f77408
+https://github.com/user-attachments/assets/e18cd1bd-0e5f-4a4b-abbc-05be54be2b98
 
 <img src="media/banner.jpg" alt="The words Product Launch 3D in thick letters, floating in a bright blue room with a phone, a red camera and small objects in glass bubbles" />
 
@@ -29,18 +29,18 @@ Happy New Year.
 
 Every frame is drawn by code, on my own laptop. **Click a film to play it with sound.**
 
-<a href="https://github.com/user-attachments/assets/4ac437f0-7e58-4afe-b797-d8eae491a523"><img src="media/gone.webp" width="100%" alt="Ten second app ad: objects float in glass bubbles around a phone, join a spinning ring, then the room turns red and the word Gone appears" /></a>
+<a href="https://github.com/user-attachments/assets/c3b4f0d5-9015-4bb0-8b95-7ab47d05c47f"><img src="media/gone.webp" width="100%" alt="Ten second app ad: objects float in glass bubbles around a phone, join a spinning ring, then the room turns red and the word Gone appears" /></a>
 
 <sub><b>Gone</b> · an app that sells what you never use. One bright room, ten seconds, no cuts.</sub>
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/user-attachments/assets/21016238-3508-49b3-bfa3-c974a0fa3dd3"><img src="media/say-it-to-everyone.webp" alt="A post flies through a dark tunnel of other posts, then a whole stadium of posts lights up around it" /></a><br/>
+<a href="https://github.com/user-attachments/assets/ffd9daf4-9f77-4081-ae8f-471cf52b6460"><img src="media/say-it-to-everyone.webp" alt="A post flies through a dark tunnel of other posts, then a whole stadium of posts lights up around it" /></a><br/>
 <sub><b>Say it to everyone</b> · X. One post, followed from the button to a stadium.</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/user-attachments/assets/469dfc52-9c18-476a-a6be-a8cf1f663286"><img src="media/camera.webp" alt="A silver and black camera in studio light, its lens coming apart into rings and closing again" /></a><br/>
+<a href="https://github.com/user-attachments/assets/548d5d68-2eed-4b8d-a615-57ad0fad4283"><img src="media/camera.webp" alt="A silver and black camera in studio light, its lens coming apart into rings and closing again" /></a><br/>
 <sub><b>Look closer</b> · a camera, from macro to a lens that comes apart.</sub>
 </td>
 </tr>
@@ -49,11 +49,11 @@ Every frame is drawn by code, on my own laptop. **Click a film to play it with s
 <table>
 <tr>
 <td valign="top">
-<a href="https://github.com/user-attachments/assets/2adf18af-deed-42dd-84f0-199521e33f8d"><img src="media/night-shift.webp" alt="A black coffee can with an amber stripe, wet with drops, its lid cracking open as the lights come on" /></a><br/>
+<a href="https://github.com/user-attachments/assets/754ba694-5b19-479b-87d3-9a0e1023c26f"><img src="media/night-shift.webp" alt="A black coffee can with an amber stripe, wet with drops, its lid cracking open as the lights come on" /></a><br/>
 <sub><b>Night Shift</b> · cold brew, tall for Reels.</sub>
 </td>
 <td valign="top">
-<a href="https://github.com/user-attachments/assets/5e0e1210-0008-47f1-8a6f-f45703d33354"><img src="media/evens.webp" alt="A restaurant bill splits into three small bills, and one person is left with the lobster" /></a><br/>
+<a href="https://github.com/user-attachments/assets/e3e8a54e-24ee-498f-aee7-6f2f5c8754fa"><img src="media/evens.webp" alt="A restaurant bill splits into three small bills, and one person is left with the lobster" /></a><br/>
 <sub><b>Evens</b> · splits the bill, tall for TikTok.</sub>
 </td>
 </tr>
@@ -66,7 +66,7 @@ The level to aim for. I made these three with Claude Code on the way here, and w
 <table>
 <tr>
 <td valign="top">
-<a href="https://github.com/user-attachments/assets/93753991-e75b-4ee2-b6ab-25a56c0ccb7c"><img src="media/nowhere-is-far.webp" alt="A green line of light races over a city at night, along the sea floor and into Tokyo" /></a><br/>
+<a href="https://github.com/user-attachments/assets/d9eaeb7e-e867-4328-b2d1-3f6742a5f7a8"><img src="media/nowhere-is-far.webp" alt="A green line of light races over a city at night, along the sea floor and into Tokyo" /></a><br/>
 <sub><b>Nowhere is far</b> · WhatsApp. One "hi" travels from Lagos to Tokyo. Built in Blender, driven by Claude.</sub>
 </td>
 </tr>
@@ -75,11 +75,11 @@ The level to aim for. I made these three with Claude Code on the way here, and w
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/user-attachments/assets/725fc0f9-dcff-4d95-8c6a-dc2c006cf254"><img src="media/da-da-da-dum.webp" alt="Four fingers tap da da da DUM, a search box answers with Beethoven, then a fish with a lamp" /></a><br/>
+<a href="https://github.com/user-attachments/assets/c8637138-5167-40e5-b455-53cbb5572a7c"><img src="media/da-da-da-dum.webp" alt="Four fingers tap da da da DUM, a search box answers with Beethoven, then a fish with a lamp" /></a><br/>
 <sub><b>Da da da DUM</b> · Google. Badly typed searches, set to Beethoven's Fifth. 2D, drawn in code.</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/user-attachments/assets/44edd7e2-148c-4a07-9e47-271242fa3be3"><img src="media/tekcify-fixed.webp" alt="A purple key jumps out of a keyboard, lands as the full stop on Someone should fix that, and the keys spell Fixed" /></a><br/>
+<a href="https://github.com/user-attachments/assets/ee9cfac9-5a98-4005-9061-2f055bd406b8"><img src="media/tekcify-fixed.webp" alt="A purple key jumps out of a keyboard, lands as the full stop on Someone should fix that, and the keys spell Fixed" /></a><br/>
 <sub><b>Fixed</b> · Tekcify, a software studio. One purple key fixes everyday computer problems. Built in Blender, driven by Claude.</sub>
 </td>
 </tr>
