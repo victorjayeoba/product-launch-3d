@@ -110,6 +110,17 @@ Then start a new chat. That's it.
 /plugin install product-launch-3d@victorjayeoba
 ```
 
+### As a file
+
+**[Download product-launch-3d.zip](https://github.com/victorjayeoba/product-launch-3d/releases/latest/download/product-launch-3d.zip)** (4 MB) and add it to your Claude account:
+
+1. In Claude, open **Plugins**, then **Add**, then **Upload plugin**, and choose the file. If your menu says **Customize** instead: **Skills**, **+**, **Create skill**, **Upload a skill**.
+2. Update Claude Code, sign in with the same account and start a new chat.
+
+**Use it in Claude Code, not the normal Claude chat.** The films are made on your own computer, and the normal chat can't reach it.
+
+Safari sometimes unpacks the file into a folder. If it does, right-click the folder and choose Compress.
+
 <details>
 <summary><b>By hand, in a terminal</b></summary>
 
